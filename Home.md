@@ -1,3 +1,3 @@
 Welcome to the test wiki!  
 
-![aaa](test/tree1.png)
+![aaa](https://github.com/tianru/test/.git/tree1.png)
