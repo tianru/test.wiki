@@ -15,4 +15,4 @@ explanation:该运算符把expression转换成type-id类型的对象。Type-id�
 ***
 #reinpreter_cast<br>
 #const_cast<br>
-[The resource of this usage](https://www.google.com"test")
+[The resource of this usage](https://www.google.com)
